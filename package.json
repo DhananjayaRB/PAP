@@ -1,0 +1,14 @@
+{
+  "name": "pap",
+  "private": true,
+  "workspaces": ["portfolio"],
+  "scripts": {
+    "build": "npm run build -w portfolio",
+    "dev": "npm run dev -w portfolio",
+    "start": "npm run start -w portfolio",
+    "lint": "npm run lint -w portfolio"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
